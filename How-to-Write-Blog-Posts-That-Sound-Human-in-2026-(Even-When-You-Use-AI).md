@@ -1,4 +1,4 @@
-`<article style="max-width:760px;margin:0 auto;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.75;color:#222;">
+<article style="max-width:760px;margin:0 auto;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.75;color:#222;">
 
 <p>A few weeks ago I opened a blog post about "growing your business online." By the second paragraph I knew nothing in it was written by someone who had ever run a business. Every sentence was correct. None of them was alive.</p>
 
@@ -106,4 +106,4 @@
 
 <p><strong>What is the fastest way to make my writing sound less robotic?</strong><br>Add one real detail to every section and shorten your longest sentences.</p>
 
-</article>`
+</article>
